@@ -15,7 +15,8 @@ https://dan-who.is-a.dev
 
 ---
 
-# Currently working on [Ripcord](https://github.com/rusux64-bit/Ripcord)
+# Currently actively working on [Ripcord](https://github.com/rusux64-bit/Ripcord) and [Open SIME](https://github.com/Dany0443/open-sime).
+
 
 ## Contact
 
