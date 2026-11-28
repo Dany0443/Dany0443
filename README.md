@@ -1,24 +1,13 @@
-# Hi, im Dan
+# Hi, I'm Dan.
 
-I am a Linux guy. I mostly self-host stuff on my own servers and mess around with infra more than I write code.
+I'm a student from Moldova and a Linux power user. I spend a good amount of my free time writing software and messing with my servers.
 
-## What I do
+### Currently
 
-Run my own custom servers, containers, and network setup. Write code occasionally for my own apps and services. Comfortable in a terminal.
+- Maintainer at [Ripcord](https://github.com/rusux64-bit/Ripcord)
+- Building and maintaining [Open SIME](https://github.com/Dany0443/open-sime)
+- Behind two Minecraft mods: [AutoCrop](https://modrinth.com/mod/autoplantseed) and [IPWL](https://modrinth.com/mod/ipwl)
 
-## Tech i'm comfortable with
+I use openSUSE, btw.
 
-Linux, Docker, Nginx, Python, Node.js, WebTools, Java, C++, MariaDB, Git
-
-## Check my personal page
-https://dan-who.is-a.dev
-
----
-
-# Currently actively working on [Ripcord](https://github.com/rusux64-bit/Ripcord) and [Open SIME](https://github.com/Dany0443/open-sime).
-
-
-## Contact
-
-Telegram: https://t.me/Dany0443
-Email: dan@webjuniors.org
+Also, check out my [personal website](https://dan-who.is-a.dev).
