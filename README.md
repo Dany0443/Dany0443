@@ -2,6 +2,8 @@
 
 I'm a student from Moldova and a Linux power user. I spend a good amount of my free time writing software and messing with my servers.
 
+I love music. Naturally, I self-host that too.
+
 ### Currently
 
 - Maintainer at [Ripcord](https://github.com/rusux64-bit/Ripcord)
